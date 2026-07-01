@@ -1,0 +1,585 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE1B817-1B85-4168-A97F-B2DA677A86C5}|Order.API\\Order.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\order.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEE1B817-1B85-4168-A97F-B2DA677A86C5}|Order.API\\Order.API.csproj|solutionrelative:order.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51113F4F-97B3-430B-B159-24D2D68810CE}|Identity.API\\Identity.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\identity.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51113F4F-97B3-430B-B159-24D2D68810CE}|Identity.API\\Identity.API.csproj|solutionrelative:identity.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CCE351A-9A6C-4D31-9F6E-0702AF023A42}|Catalog.API\\Catalog.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\catalog.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CCE351A-9A6C-4D31-9F6E-0702AF023A42}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9744542-A13C-43E6-B313-87C7C1BAEE52}|Gateway.API\\Gateway.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\gateway.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E9744542-A13C-43E6-B313-87C7C1BAEE52}|Gateway.API\\Gateway.API.csproj|solutionrelative:gateway.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9744542-A13C-43E6-B313-87C7C1BAEE52}|Gateway.API\\Gateway.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\gateway.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9744542-A13C-43E6-B313-87C7C1BAEE52}|Gateway.API\\Gateway.API.csproj|solutionrelative:gateway.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE1B817-1B85-4168-A97F-B2DA677A86C5}|Order.API\\Order.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\order.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CEE1B817-1B85-4168-A97F-B2DA677A86C5}|Order.API\\Order.API.csproj|solutionrelative:order.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51113F4F-97B3-430B-B159-24D2D68810CE}|Identity.API\\Identity.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\identity.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{51113F4F-97B3-430B-B159-24D2D68810CE}|Identity.API\\Identity.API.csproj|solutionrelative:identity.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE1B817-1B85-4168-A97F-B2DA677A86C5}|Order.API\\Order.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\order.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEE1B817-1B85-4168-A97F-B2DA677A86C5}|Order.API\\Order.API.csproj|solutionrelative:order.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE1B817-1B85-4168-A97F-B2DA677A86C5}|Order.API\\Order.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\order.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CEE1B817-1B85-4168-A97F-B2DA677A86C5}|Order.API\\Order.API.csproj|solutionrelative:order.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Identity.API\\Migrations\\20260628063335_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Identity.API\\Migrations\\20260628063335_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51113F4F-97B3-430B-B159-24D2D68810CE}|Identity.API\\Identity.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\identity.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51113F4F-97B3-430B-B159-24D2D68810CE}|Identity.API\\Identity.API.csproj|solutionrelative:identity.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51113F4F-97B3-430B-B159-24D2D68810CE}|Identity.API\\Identity.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\identity.api\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51113F4F-97B3-430B-B159-24D2D68810CE}|Identity.API\\Identity.API.csproj|solutionrelative:identity.api\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CCE351A-9A6C-4D31-9F6E-0702AF023A42}|Catalog.API\\Catalog.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\catalog.api\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CCE351A-9A6C-4D31-9F6E-0702AF023A42}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CCE351A-9A6C-4D31-9F6E-0702AF023A42}|Catalog.API\\Catalog.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\catalog.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CCE351A-9A6C-4D31-9F6E-0702AF023A42}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51113F4F-97B3-430B-B159-24D2D68810CE}|Identity.API\\Identity.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\identity.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51113F4F-97B3-430B-B159-24D2D68810CE}|Identity.API\\Identity.API.csproj|solutionrelative:identity.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51113F4F-97B3-430B-B159-24D2D68810CE}|Identity.API\\Identity.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\identity.api\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51113F4F-97B3-430B-B159-24D2D68810CE}|Identity.API\\Identity.API.csproj|solutionrelative:identity.api\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51113F4F-97B3-430B-B159-24D2D68810CE}|Identity.API\\Identity.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\identity.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51113F4F-97B3-430B-B159-24D2D68810CE}|Identity.API\\Identity.API.csproj|solutionrelative:identity.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51113F4F-97B3-430B-B159-24D2D68810CE}|Identity.API\\Identity.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\identity.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{51113F4F-97B3-430B-B159-24D2D68810CE}|Identity.API\\Identity.API.csproj|solutionrelative:identity.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE1B817-1B85-4168-A97F-B2DA677A86C5}|Order.API\\Order.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\order.api\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEE1B817-1B85-4168-A97F-B2DA677A86C5}|Order.API\\Order.API.csproj|solutionrelative:order.api\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE1B817-1B85-4168-A97F-B2DA677A86C5}|Order.API\\Order.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\order.api\\dtos\\productinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEE1B817-1B85-4168-A97F-B2DA677A86C5}|Order.API\\Order.API.csproj|solutionrelative:order.api\\dtos\\productinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE1B817-1B85-4168-A97F-B2DA677A86C5}|Order.API\\Order.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\order.api\\services\\catalogapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEE1B817-1B85-4168-A97F-B2DA677A86C5}|Order.API\\Order.API.csproj|solutionrelative:order.api\\services\\catalogapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\Migrations\\20260628003425_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Order.API\\Migrations\\20260628003425_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE1B817-1B85-4168-A97F-B2DA677A86C5}|Order.API\\Order.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\order.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEE1B817-1B85-4168-A97F-B2DA677A86C5}|Order.API\\Order.API.csproj|solutionrelative:order.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CCE351A-9A6C-4D31-9F6E-0702AF023A42}|Catalog.API\\Catalog.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\catalog.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0CCE351A-9A6C-4D31-9F6E-0702AF023A42}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE1B817-1B85-4168-A97F-B2DA677A86C5}|Order.API\\Order.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\order.api\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEE1B817-1B85-4168-A97F-B2DA677A86C5}|Order.API\\Order.API.csproj|solutionrelative:order.api\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE1B817-1B85-4168-A97F-B2DA677A86C5}|Order.API\\Order.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\order.api\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEE1B817-1B85-4168-A97F-B2DA677A86C5}|Order.API\\Order.API.csproj|solutionrelative:order.api\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CCE351A-9A6C-4D31-9F6E-0702AF023A42}|Catalog.API\\Catalog.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\catalog.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0CCE351A-9A6C-4D31-9F6E-0702AF023A42}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CCE351A-9A6C-4D31-9F6E-0702AF023A42}|Catalog.API\\Catalog.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\catalog.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CCE351A-9A6C-4D31-9F6E-0702AF023A42}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CCE351A-9A6C-4D31-9F6E-0702AF023A42}|Catalog.API\\Catalog.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\catalog.api\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CCE351A-9A6C-4D31-9F6E-0702AF023A42}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\Migrations\\20260628001004_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Catalog.API\\Migrations\\20260628001004_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CCE351A-9A6C-4D31-9F6E-0702AF023A42}|Catalog.API\\Catalog.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\catalog.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CCE351A-9A6C-4D31-9F6E-0702AF023A42}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CCE351A-9A6C-4D31-9F6E-0702AF023A42}|Catalog.API\\Catalog.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\catalog.api\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CCE351A-9A6C-4D31-9F6E-0702AF023A42}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CCE351A-9A6C-4D31-9F6E-0702AF023A42}|Catalog.API\\Catalog.API.csproj|c:\\users\\zall\\downloads\\new folder\\ecommercemicroservices\\catalog.api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CCE351A-9A6C-4D31-9F6E-0702AF023A42}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Gateway.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Gateway.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Gateway.API\\appsettings.json",
+              "RelativeToolTip": "Gateway.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-28T18:08:12.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Identity.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Identity.API\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Identity.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Identity.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T06:28:13.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Order.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\appsettings.json",
+              "RelativeToolTip": "Order.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-28T00:27:11.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Identity.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Identity.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Identity.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Identity.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-28T06:29:56.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\Program.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Program.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\Program.cs",
+              "RelativeToolTip": "Catalog.API\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:05:47.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Identity.API\\Program.cs",
+              "RelativeDocumentMoniker": "Identity.API\\Program.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Identity.API\\Program.cs",
+              "RelativeToolTip": "Identity.API\\Program.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T06:31:14.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\Program.cs",
+              "RelativeDocumentMoniker": "Order.API\\Program.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\Program.cs",
+              "RelativeToolTip": "Order.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowG4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:26:16.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Gateway.API\\Program.cs",
+              "RelativeDocumentMoniker": "Gateway.API\\Program.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Gateway.API\\Program.cs",
+              "RelativeToolTip": "Gateway.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T18:11:49.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Order.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Order.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-28T00:22:10.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20260628063335_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Identity.API\\Migrations\\20260628063335_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Identity.API\\Migrations\\20260628063335_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Identity.API\\Migrations\\20260628063335_InitialCreate.cs",
+              "RelativeToolTip": "Identity.API\\Migrations\\20260628063335_InitialCreate.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T06:33:35.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Order.API\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Order.API\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:39:18.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Identity.API\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "Identity.API\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Identity.API\\Services\\TokenService.cs",
+              "RelativeToolTip": "Identity.API\\Services\\TokenService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAowC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T06:31:36.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Identity.API\\DTOs\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "Identity.API\\DTOs\\AuthDtos.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Identity.API\\DTOs\\AuthDtos.cs",
+              "RelativeToolTip": "Identity.API\\DTOs\\AuthDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T06:32:26.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Identity.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Identity.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Identity.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Identity.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAowFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T06:32:47.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Identity.API\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Identity.API\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Identity.API\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Identity.API\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T06:27:41.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Catalog.API\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:17:36.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\DTOs\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "Catalog.API\\DTOs\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:17:11.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Identity.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Identity.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Identity.API\\appsettings.json",
+              "RelativeToolTip": "Identity.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-28T06:28:49.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\DTOs\\OrderDto.cs",
+              "RelativeDocumentMoniker": "Order.API\\DTOs\\OrderDto.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\DTOs\\OrderDto.cs",
+              "RelativeToolTip": "Order.API\\DTOs\\OrderDto.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:38:51.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20260628003425_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\Migrations\\20260628003425_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Order.API\\Migrations\\20260628003425_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\Migrations\\20260628003425_InitialCreate.cs",
+              "RelativeToolTip": "Order.API\\Migrations\\20260628003425_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:34:25.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductInfoDto.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\DTOs\\ProductInfoDto.cs",
+              "RelativeDocumentMoniker": "Order.API\\DTOs\\ProductInfoDto.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\DTOs\\ProductInfoDto.cs",
+              "RelativeToolTip": "Order.API\\DTOs\\ProductInfoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:28:45.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CatalogApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\Services\\CatalogApiClient.cs",
+              "RelativeDocumentMoniker": "Order.API\\Services\\CatalogApiClient.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\Services\\CatalogApiClient.cs",
+              "RelativeToolTip": "Order.API\\Services\\CatalogApiClient.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:28:37.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Order.API\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Order.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:25:40.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Order.API\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\Models\\Order.cs",
+              "RelativeToolTip": "Order.API\\Models\\Order.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:25:19.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Order.API\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Order.API\\Models\\OrderItem.cs",
+              "RelativeToolTip": "Order.API\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:25:19.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Catalog.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\appsettings.json",
+              "RelativeToolTip": "Catalog.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-28T00:06:13.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Catalog.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Catalog.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-28T00:14:58.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Catalog.API\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:12:09.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\DTOs\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\DTOs\\CategoryDto.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\DTOs\\CategoryDto.cs",
+              "RelativeToolTip": "Catalog.API\\DTOs\\CategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:11:07.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20260628001004_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\Migrations\\20260628001004_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Migrations\\20260628001004_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\Migrations\\20260628001004_InitialCreate.cs",
+              "RelativeToolTip": "Catalog.API\\Migrations\\20260628001004_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:10:04.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Catalog.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:04:40.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\Models\\Category.cs",
+              "RelativeToolTip": "Catalog.API\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:02:43.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\ZALL\\Downloads\\New folder\\ECommerceMicroservices\\Catalog.API\\Models\\Product.cs",
+              "RelativeToolTip": "Catalog.API\\Models\\Product.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:02:41.975Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

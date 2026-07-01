@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Catalog.API/Catalog.API.csproj" />
+  <Project Path="Gateway.API/Gateway.API.csproj" />
+  <Project Path="Identity.API/Identity.API.csproj" />
+  <Project Path="Order.API/Order.API.csproj" />
+</Solution>

@@ -1,0 +1,98 @@
+version: '3.8'
+
+services:
+
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: sqlserver
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=YourStrong@Passw0rd
+      - MSSQL_PID=Express
+    ports:
+      - "1434:1433"
+    volumes:
+      - sqlserver_data:/var/opt/mssql
+    networks:
+      - ecommerce-network
+
+  catalog.api:
+    build:
+      context: .
+      dockerfile: Catalog.API/Dockerfile
+    container_name: catalog-api
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=CatalogDb;User Id=sa;Password=YourStrong@Passw0rd;TrustServerCertificate=True;
+    ports:
+      - "5001:8080"
+    depends_on:
+      - sqlserver
+    networks:
+      - ecommerce-network
+
+  order.api:
+    build:
+      context: .
+      dockerfile: Order.API/Dockerfile
+    container_name: order-api
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=OrderDb;User Id=sa;Password=YourStrong@Passw0rd;TrustServerCertificate=True;
+      - CatalogApiBaseUrl=http://catalog.api:8080
+      - JwtSettings__SecretKey=ThisIsMySecretKeyForJwtTokenGeneration123!
+      - JwtSettings__Issuer=ECommerceMicroservices
+      - JwtSettings__Audience=ECommerceMicroservicesUsers
+    ports:
+      - "5002:8080"
+    depends_on:
+      - sqlserver
+      - catalog.api
+    networks:
+      - ecommerce-network
+
+  identity.api:
+    build:
+      context: .
+      dockerfile: Identity.API/Dockerfile
+    container_name: identity-api
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=IdentityDb;User Id=sa;Password=YourStrong@Passw0rd;TrustServerCertificate=True;
+      - JwtSettings__SecretKey=ThisIsMySecretKeyForJwtTokenGeneration123!
+      - JwtSettings__Issuer=ECommerceMicroservices
+      - JwtSettings__Audience=ECommerceMicroservicesUsers
+      - JwtSettings__ExpiryMinutes=60
+    ports:
+      - "5003:8080"
+    depends_on:
+      - sqlserver
+    networks:
+      - ecommerce-network
+
+  gateway.api:
+    build:
+      context: .
+      dockerfile: Gateway.API/Dockerfile
+    container_name: gateway-api
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+    ports:
+      - "5000:8080"
+    depends_on:
+      - catalog.api
+      - order.api
+      - identity.api
+    networks:
+      - ecommerce-network
+
+volumes:
+  sqlserver_data:
+
+networks:
+  ecommerce-network:
+    driver: bridge
